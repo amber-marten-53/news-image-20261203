@@ -1,0 +1,20 @@
+{
+  "calculated_at": "2026-12-03T19:06:01.145400+00:00",
+  "source": "2026-12-03T18-41-13-029Z_01a23d35-e944-7262-9e0b-c45c7e9d4a2b.jsonl",
+  "source_sha256": "aefc1f4696dbf8a169e6a0606c9e70f91f9829e1871d477937b6185b823ce937",
+  "through": "2026-12-03T19:06:01.090Z",
+  "model_requests_with_usage": 42,
+  "provider_models": [
+    "xingchi/gpt-6.1-sol"
+  ],
+  "usage": {
+    "input": 573457,
+    "output": 39817,
+    "cacheRead": 2016805,
+    "cacheWrite": 0,
+    "reasoning": 14075,
+    "totalTokens": 2630079
+  },
+  "categories": "input = uncached input; cacheRead = cached input; output = output including any reasoning. cacheWrite is reported separately. Do not add reasoning to totalTokens again.",
+  "scope": "Actual native-log snapshot; responses not yet written to the log are excluded. Recalculate after the session ends for a final whole-session bill."
+}
