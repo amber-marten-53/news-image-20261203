@@ -1,0 +1,25 @@
+{
+  "checked_at": "2026-12-03T19:01:43.331054+00:00",
+  "runtime": "v22.23.5",
+  "format": "PNG",
+  "mode": "RGB",
+  "dimensions": [
+    1024,
+    1024
+  ],
+  "bytes": 294787,
+  "maximum_bytes": 1048576,
+  "sha256": "b95b24632af4daa148f0392c167bfb2fcd061db488fd34137943ca4f8df534ff",
+  "all_chunk_checksums_valid": true,
+  "ends_at_iend": true,
+  "fully_decoded": true,
+  "offline_execution": "Both runs executed inside Linux network namespaces using unshare -n.",
+  "runs_byte_identical": true,
+  "preview": "evidence/preview-300.png",
+  "preview_dimensions": [
+    300,
+    300
+  ],
+  "readability_evidence": "Tesseract OCR of the actual 300px image is preserved in evidence/preview-300-ocr.txt. Main labels use approximately 14px at 300px width and explanatory captions approximately 9\u201310px.",
+  "visual_inspection": "The active model cannot receive image attachments. The preview and OCR are provided; no human visual review is claimed."
+}
